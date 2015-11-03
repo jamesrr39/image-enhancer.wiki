@@ -1,6 +1,6 @@
 # Writing new transformations for the CLI app
 
-In addition to [writing your new transformation](./writing-transformations.md), if you want to add your transformation to be usable through the CLI app, you'll need to modify the following files:
+In addition to [writing your new transformation](./writing-transformations), if you want to add your transformation to be usable through the CLI app, you'll need to modify the following files:
 
 * `TransformationTypes` - add your transformation into the `TransformationTypes` enum
 * `AppArgs`
